@@ -1,0 +1,10 @@
+[
+  {"id":"N-01","titulo":"Cierre de matriculas extraordinarias","categoria":"Academico","resumen":"Ultimo dia para registrar asignaturas con recargo en secretaria.","fecha":"2026-12-28"},
+  {"id":"N-02","titulo":"Mantenimiento del portal estudiantil","categoria":"Sistemas","resumen":"Interrupcion programada de 02:00 a 04:00 por actualizacion.","fecha":"2026-12-29"},
+  {"id":"N-03","titulo":"Convocatoria de ayudantias de catedra","categoria":"Academico","resumen":"Postulaciones abiertas para estudiantes con promedio mayor a 8.5.","fecha":"2026-12-30"},
+  {"id":"N-04","titulo":"Horario especial de biblioteca central","categoria":"Servicios","resumen":"Atencion continua en salas de lectura durante periodo de examenes.","fecha":"2027-01-03"},
+  {"id":"N-05","titulo":"Campana de vacunacion en campus","categoria":"Bienestar","resumen":"Modulo medico disponible en el coliseo de 08:30 a 15:00.","fecha":"2027-01-05"},
+  {"id":"N-06","titulo":"Entrega de becas de movilidad","categoria":"Becas","resumen":"Publicacion de beneficiarios para intercambio del primer semestre.","fecha":"2027-01-07"},
+  {"id":"N-07","titulo":"Feria de proyectos integradores","categoria":"Eventos","resumen":"Inscripcion de stands para equipos de ingenieria y ciencias.","fecha":"2027-01-10"},
+  {"id":"N-08","titulo":"Actualizacion de normas de laboratorio","categoria":"Seguridad","resumen":"Uso obligatorio de mandil y calzado cerrado en practicas.","fecha":"2027-01-12"}
+]
